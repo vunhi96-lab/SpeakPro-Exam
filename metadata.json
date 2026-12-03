@@ -1,0 +1,6 @@
+{
+  "name": "Giả lập Thi Nói HSG Quốc Gia (Fobi Student Exam)",
+  "description": "Phần mềm mô phỏng phòng thi nói các môn Ngoại ngữ Kỳ thi chọn Học sinh Giỏi Quốc gia theo chuẩn Công văn 206/QLCL-QLT của Cục Quản lý chất lượng - Bộ Giáo dục và Đào tạo.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
